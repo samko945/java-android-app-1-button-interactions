@@ -12,8 +12,18 @@
         <item name="cornerRadius">6dp</item>
         <item name="android:textColor">@color/black</item>
         <item name="android:backgroundTint">@color/white2</item>
+    </style>
 
-
+    <style name="ThemeButton" >
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">45dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:layout_marginVertical">0dp</item>
+        <item name="android:layout_marginHorizontal">4dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">14sp</item>
+        <item name="cornerRadius">6dp</item>
+        <item name="android:textColor">@color/black</item>
     </style>
 
 

@@ -7,4 +7,8 @@
         #FFFFFFFF
     </color>
     <color name="white2">#F3F3F3</color>
+    <color name="blue">#90C6FF</color>
+    <color name="green">#55BD92</color>
+    <color name="pink">#F4A8E3</color>
+
 </resources>
