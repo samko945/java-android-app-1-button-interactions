@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
@@ -10,7 +11,7 @@
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height=""
+        android:layout_height="0dp"
         android:layout_weight="10"
         android:background="@color/white"
         android:elevation="4dp"
@@ -22,7 +23,7 @@
             android:layout_height="wrap_content"
             android:textAlignment="center"
             android:text="Animal guide"
-            android:textSize="18dp"
+            android:textSize="32sp"
             android:textColor="@color/black"
             android:layout_marginTop="10dp"
             android:textStyle="bold"
@@ -30,7 +31,7 @@
 
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
-            android:layout_height="150dp"
+            android:layout_height="350dp"
             android:layout_margin="10dp"
             app:cardCornerRadius="6dp"
             app:cardUseCompatPadding="false"
@@ -52,53 +53,34 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_margin="0dp"
                 android:orientation="horizontal"
-                android:paddingHorizontal="8dp">
+                android:paddingHorizontal="8dp"
+                android:layout_margin="0dp"
+                >
 
                 <Button
-                    android:id="@+id/button"
-                    android:layout_width="0dp"
-                    android:layout_height="36dp"
-                    android:layout_marginHorizontal="2dp"
-                    android:layout_weight="1"
-                    android:padding="0dp"
+                    android:id="@+id/btnCat"
                     android:text="Cat"
-                    android:textSize="10dp"
-                    app:cornerRadius="6dp" />
+                    style="@style/AnimalButton"
+                    />
 
                 <Button
-                    android:id="@+id/button"
-                    android:layout_width="0dp"
-                    android:layout_height="36dp"
-                    android:layout_marginHorizontal="2dp"
-                    android:layout_weight="1"
-                    android:padding="0dp"
+                    android:id="@+id/btnGecko"
                     android:text="Gecko"
-                    android:textSize="10dp"
-                    app:cornerRadius="6dp" />
+                    style="@style/AnimalButton"
+                    />
 
                 <Button
-                    android:id="@+id/button"
-                    android:layout_width="0dp"
-                    android:layout_height="36dp"
-                    android:layout_marginHorizontal="2dp"
-                    android:layout_weight="1"
-                    android:padding="0dp"
+                    android:id="@+id/btnMouse"
                     android:text="Mouse"
-                    android:textSize="10dp"
-                    app:cornerRadius="6dp" />
+                    style="@style/AnimalButton"
+                    />
 
                 <Button
-                    android:id="@+id/button"
-                    android:layout_width="0dp"
-                    android:layout_height="36dp"
-                    android:layout_marginHorizontal="2dp"
-                    android:layout_weight="1"
-                    android:padding="0dp"
+                    android:id="@+id/btnDog"
                     android:text="Dog"
-                    android:textSize="10dp"
-                    app:cornerRadius="6dp" />
+                    style="@style/AnimalButton"
+                    />
 
             </LinearLayout>
 
@@ -109,50 +91,28 @@
                 android:paddingHorizontal="8dp">
 
                 <Button
-                    android:id="@+id/button"
-                    android:layout_width="0dp"
-                    android:layout_height="36dp"
-                    android:layout_marginHorizontal="2dp"
-                    android:layout_weight="1"
-                    android:padding="0dp"
+                    android:id="@+id/btnBird"
                     android:text="Bird"
-                    android:textSize="10dp"
-                    app:cornerRadius="6dp" />
-
-                <Button
-                    android:id="@+id/button"
-                    android:layout_width="0dp"
-                    android:layout_height="36dp"
-                    android:layout_marginHorizontal="2dp"
-                    android:layout_weight="1"
-                    android:padding="0dp"
-                    android:text="Lamb"
-                    android:textSize="10dp"
-                    app:cornerRadius="6dp"
-
+                    style="@style/AnimalButton"
                     />
 
                 <Button
-                    android:id="@+id/button"
-                    android:layout_width="0dp"
-                    android:layout_height="36dp"
-                    android:layout_marginHorizontal="2dp"
-                    android:layout_weight="1"
-                    android:padding="0dp"
-                    android:text="Dolphin"
-                    android:textSize="10dp"
-                    app:cornerRadius="6dp" />
+                    android:id="@+id/btnLamb"
+                    android:text="Lamb"
+                    style="@style/AnimalButton"
+                    />
 
                 <Button
-                    android:id="@+id/button"
-                    android:layout_width="0dp"
-                    android:layout_height="36dp"
-                    android:layout_marginHorizontal="2dp"
-                    android:layout_weight="1"
-                    android:padding="0dp"
+                    android:id="@+id/btnDolphin"
+                    android:text="Dolphin"
+                    style="@style/AnimalButton"
+                    />
+
+                <Button
+                    android:id="@+id/btnLocust"
                     android:text="Locust"
-                    android:textSize="10dp"
-                    app:cornerRadius="6dp" />
+                    style="@style/AnimalButton"
+                    />
 
             </LinearLayout>
 
@@ -163,7 +123,7 @@
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height=""
+        android:layout_height="0dp"
         android:layout_weight="2"
         android:background="@color/white2"
         android:orientation="vertical">
