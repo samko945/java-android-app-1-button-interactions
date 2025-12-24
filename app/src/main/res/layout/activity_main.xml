@@ -10,6 +10,7 @@
     tools:context=".MainActivity">
 
     <LinearLayout
+        android:id="@+id/containerMain"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="7"
@@ -123,6 +124,7 @@
     </LinearLayout>
 
     <LinearLayout
+        android:id="@+id/containerTwo"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="2"
